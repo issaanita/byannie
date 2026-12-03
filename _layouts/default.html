@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>
+            byani
+        </title>
+        <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&amp;display=swap" rel="stylesheet">
+        <link rel="icon" href="icons/byani.png">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="frame{% if page.path == "index.html" %} intro{% endif %}">
+            {% if page.path == "index.html" %}
+            <span class="cursor" aria-hidden="true"></span>
+            {% endif %}
+            <div class="titlebar">
+                <span>
+                    byani
+                </span>
+                <span class="winbuttons" aria-hidden="true">
+                    <span class="min"></span>
+                    <span class="max"></span>
+                    <span class="close">x</span>
+                </span>
+            </div>
+            <img class="banner" src="images/aquamarine.png">
+            <img class="logo" src="icons/byani.png">
+            <img class="banner-mascot" src="icons/axo.png">
+            <div class="layout">
+                <nav class="side">
+                    <h3>
+                        info.exe
+                    </h3>
+                    <ul>
+                        <li>
+                            <a href="index.html"{% if page.path == "index.html" %} class="current"{% endif %}>
+                                /home/user
+                            </a>
+                        </li>
+                        <li>
+                            <a href="about.html"{% if page.path == "about.html" %} class="current"{% endif %}>
+                                meet_the_dev()
+                            </a>
+                        </li>
+                    </ul>
+                    <h3>
+                        Stuff I Make
+                    </h3>
+                    <ul>
+                        <li>
+                            <a href="projects.html"{% if page.path == "projects.html" %} class="current"{% endif %}>
+                                projects
+                            </a>
+                        </li>
+                    </ul>
+                    <h3>
+                        Stuff I Like
+                    </h3>
+                    <ul>
+                        <li>
+                            <a href="favorites.html"{% if page.path == "favorites.html" %} class="current"{% endif %}>
+                                favorites
+                            </a>
+                        </li>
+                    </ul>
+                    <h3>
+                        Blog
+                    </h3>
+                    <ul>
+                        <li>
+                            <a href="blog.html"{% if page.path == "blog.html" %} class="current"{% endif %}>
+                                messages
+                            </a>
+                        </li>
+                    </ul>
+                    <h3>
+                        Contact
+                    </h3>
+                    <ul>
+                        <li>
+                            <a href="mailto:issaannita@gmail.com">
+                                email
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://github.com/issaanita">
+                                github
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+                <main>
+                    <div class="title">
+                        <h1>
+                            {{ page.heading }}
+                        </h1>
+                        {% if page.subtitle %}
+                        <small>
+                            {{ page.subtitle }}
+                        </small>
+                        {% endif %}
+                    </div>
+                    {{ content }}
+                </main>
+                <aside>
+                    <div class="card">
+                        <h2>
+                            <img src="icons/axohello.png" width="55" height="45">
+                            &nbsp;&nbsp; HELLO&nbsp;&nbsp;HELLO&nbsp;&nbsp;!
+                        </h2>
+                        Good to have you here!!
+                        I'm <a href="about.html">Anita,</a>
+                        I go by issaanita or byani<br>
+                    </div>
+                    <div class="card pink">
+                        <h2>
+                            <img src="icons/axolove.png" width="55" height="45">
+                            &nbsp;&nbsp;current
+                        </h2>
+                        topic:
+                        <br>
+                        &nbsp;&nbsp;computer systems
+                        <br>
+                        obsession:
+                        <br>
+                        &nbsp;&nbsp;bokeh aesthetics
+                        <br>
+                        song:
+                        <br>
+                        &nbsp;&nbsp;Lasso Me the Moon
+                    </div>
+                    <div class="card">
+                        <h2>
+                            <img src="icons/axoshades.png" width="55" height="45">
+                            &nbsp;&nbsp;connect
+                        </h2>
+                        <div class="icons">
+                            <a href="mailto:issaannita@gmail.com">
+                                <img src="icons/gmail.png" alt="gmail">
+                            </a>
+                            <a href="https://github.com/issaanita">
+                                <img src="icons/github.png" alt="github">
+                            </a>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+            <footer>
+                <div class="buttons">
+                    <a class="button" href="https://github.com/issaanita">
+                        GitHub
+                    </a>
+                    <a class="button" href="mailto:issaannita@gmail.com">
+                        email
+                    </a>
+                    <a class="button" href="documents/Anita_Issa_CV.pdf">
+                        resume
+                    </a>
+                    <span class="button">
+                        made in nano
+                    </span>
+                </div>
+                <p>
+                    layout inspired by old y2k and indie websites <3
+                </p>
+            </footer>
+        </div>
+    </body>
+</html>
