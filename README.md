@@ -1,4 +1,4 @@
-# Byannie
+# [Byannie](https://byannie.pages.dev)
 
 Static personal blog styled like a stack of pixel-art desktop windows
 
